@@ -1,0 +1,9 @@
+housing_price_data
+House ID: the house ID
+City: the location of the house
+House Area: the area of the house
+No. of Bedrooms: how many bedrooms in the house
+No. of Toilets: how many toilets in the house
+Stories: how many stories the house have
+Renovation: the renovation status of the house
+Price: the price of the house
